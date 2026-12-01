@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.carloscarmona.loshijosdedios",
+      "sha256_cert_fingerprints": [
+        "E0:91:91:8A:64:0E:01:9E:A5:49:87:30:58:23:80:10:E4:E5:A2:AA:08:88:8F:35:64:F9:40:41:DD:2A:E5:AC",
+        "4C:96:65:78:AB:05:78:D7:7C:9A:A6:96:D5:5B:60:ED:F8:E7:AF:BB:9E:F3:E7:08:67:7A:CA:82:4D:35:4A:07"
+      ]
+    }
+  }
+]
