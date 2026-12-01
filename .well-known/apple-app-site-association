@@ -8,7 +8,7 @@
         "components": [
           {
             "/": "/o/*",
-            "comment": "Obra: /o/{obra}[?c={capítulo}]"
+            "comment": "Obra: /o/{obra}"
           }
         ]
       }
