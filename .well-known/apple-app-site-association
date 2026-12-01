@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "5L8Y7BS832.com.carloscarmona.loshijosdedios"
+        ],
+        "components": [
+          {
+            "/": "/o/*",
+            "comment": "Obra: /o/{obra}[?c={capítulo}]"
+          }
+        ]
+      }
+    ]
+  }
+}
